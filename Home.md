@@ -175,4 +175,4 @@ If you would like to know more about the scientific basis of this work. The foll
 * Teknomo, K. (2015) Ideal Flow Based on Random Walk on Directed Graph, The 9th International collaboration Symposium on Information, Production and Systems (ISIPS 2015) 16-18 Nov 2015, Waseda University, KitaKyushu, Japan.
 
 # Known Issues
-See: [closed-issues](https://github.com/teknomo/ifn-transport/pulse#closed-issues)
+See: [closed-issues](https://github.com/teknomo/ifn-transport/issues?q=is%3Aissue+is%3Aclosed)
